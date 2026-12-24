@@ -38,7 +38,7 @@
     "typecheck": "turbo run typecheck"
   },
   "dependencies": {
-    "axios": "^1.18.0",
+    "axios": "^1.22.0",
     "react-router-dom": "7.18.1",
     "zustand": "^5.0.14"
   },
